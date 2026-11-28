@@ -1,7 +1,6 @@
 # 📚 Readora Digital Bookstore | مكتبة ريدورا الرقمية
 
 This project is developed for the **Operating Systems Lab – Assignments #2 & #3**. It started as a locally Dockerized digital bookstore web application and was then deployed to a live cloud production environment using **Docker**, **Docker Compose**, and **GitHub Codespaces (Cloud Linux VPS)**.  
-هذا مشروعي لمختبر **أنظمة التشغيل (الواجب الثاني والثالث)**؛ بدأ كتطبيق مكتبة رقمية مغلّف بـ **Docker** على الجهاز المحلي، ثم تم نشره على سيرفر سحابي حقيقي (**Cloud VPS**) ليعمل أونلاين عبر الإنترنت.
 
 ---
 
