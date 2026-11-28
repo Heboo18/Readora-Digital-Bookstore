@@ -9,7 +9,7 @@
     "start": "concurrently \"npm run client\" \"npm run server\"",
     "dev": "concurrently \"npm run db\" \"npm run cloud\"",
     "build": "concurrently \"cd client && npm run build\" \"cd server && npm run build\"",
-    "db": "docker run -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=ekitab -p 5432:5432 docker.io/postgres:15.2-alpine",
+    "db": "docker run -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=Readora -p 5432:5432 docker.io/postgres:15.2-alpine",
     "cloud": "docker run -p 9000:9000 -p 9001:9001 -e \"MINIO_ACCESS_KEY=minioadmin\" -e \"MINIO_SECRET_KEY=minioadmin\" -e \"MINIO_ROOT_USER=minioadmin\" -e \"MINIO_ROOT_PASSWORD=minioadmin\" docker.io/minio/minio server --console-address \":9001\" /data",
     "client": "cd client && npm run start",
     "server": "cd server && npm run start"
